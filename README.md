@@ -133,7 +133,33 @@ Currently exploring:
 
 ---
 
-# 06 — CONNECT
+### ◈ NO-CODE & AI AUTOMATION
+
+**[06. Customer Support Ticket Automation System](#)**
+
+An automated customer support workflow that collects incoming tickets, classifies and prioritizes them using Google Sheets, and sends personalized email notifications based on ticket priority.
+
+`Make` `Google Forms` `Google Sheets` `Gmail` `No-Code Automation`
+
+**Key Features**
+- Automated ticket collection through Google Forms.
+- Ticket classification and priority handling.
+- Google Sheets integration for storing ticket records.
+- Automated email notifications for high-priority and normal tickets.
+- Tested using multiple email scenarios.
+
+**[07. AI Lead Qualification System](https://github.com/mrudulav19/ai-lead-qualification-system)**
+
+An AI-powered lead qualification workflow built with n8n and Google Gemini. It analyzes incoming business leads, assigns priority scores, stores qualification results, and sends personalized emails based on lead priority.
+
+`n8n` `Google Gemini` `Google Sheets` `Gmail` `JavaScript` `AI Automation`
+
+**Key Features**
+- Automated lead capture using Google Sheets.
+- AI-powered lead analysis and scoring.
+- High, Medium, and Low priority classification.
+- Structured JSON processing using JavaScript.
+- Automated lead storage and personalized Gmail notifications.
 
 <div align="center">
 
